@@ -1,0 +1,16 @@
+
+PMO PROJECT PLAN
+
+Project Name: Web Development
+
+Objective:
+To develop and maintain a web application.
+
+Project Activities:
+1. Requirement Analysis
+2. Development
+3. Testing
+4. Deployment
+
+Project Status:
+In Progress
